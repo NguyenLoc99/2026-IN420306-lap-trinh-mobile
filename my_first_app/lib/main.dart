@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 // Sửa thông tin cá nhân của bạn tại đây.
 const String studentName = 'Nguyễn Lộc';
