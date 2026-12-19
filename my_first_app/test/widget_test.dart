@@ -7,7 +7,7 @@ void main() {
     await tester.pumpWidget(const MyApp());
 
     expect(find.byType(ProfileCard), findsOneWidget);
-    expect(find.text(studentName), findsOneWidget);
+    expect(find.text(studentName), findsNWidgets(2));
     expect(find.text(universityName), findsOneWidget);
   });
 }

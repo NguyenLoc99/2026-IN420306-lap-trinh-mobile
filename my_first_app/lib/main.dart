@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
-
-// Sửa thông tin cá nhân của bạn tại đây.
-const String studentName = 'Nguyễn Lộc';
-const String studentMajor = 'Khoa Công nghệ và Kỹ thuật';
-const String universityName = 'Trường Đại học Đồng Tháp';
-const String courseName = 'Lập trình ứng dụng cho mobile';
-const String avatarPath = '1786279627600_279237435440736292_2992143713337009218_8c3cd2eca551fd79b406eb00c70f3359.jpg';
-const String logoPath = 'assets/logo_dthu.png';
+import 'screens/main_screen.dart';
 
 void main() {
   runApp(const MyApp());
 }
+const String avatarPath = 'assets/loc.jpg';
+const String courseName = 'Lập trình ứng dụng cho mobile';
+const String logoPath = 'assets/logo_dthu.png';
+const String studentMajor = 'Khoa Công nghệ và Kỹ thuật';
+const String studentName = 'Nguyễn Lộc';
+
+const String universityName = 'Trường Đại học Đồng Tháp';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -21,25 +21,7 @@ class MyApp extends StatelessWidget {
       title: 'Hồ sơ cá nhân',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.indigo)),
-      home: const ProfileScreen(),
-    );
-  }
-}
-
-class ProfileScreen extends StatelessWidget {
-  const ProfileScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: const Color(0xFFEEF0F8),
-      appBar: AppBar(title: const Text('Hồ sơ cá nhân'), centerTitle: true),
-      body: const Center(
-        child: SingleChildScrollView(
-          padding: EdgeInsets.all(24),
-          child: ProfileCard(),
-        ),
-      ),
+      home: const MainScreen(),
     );
   }
 }
@@ -121,3 +103,21 @@ class ProfileCard extends StatelessWidget {
     );
   }
 }
+
+// class ProfileScreen extends StatelessWidget {
+//   const ProfileScreen({super.key});
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       backgroundColor: const Color(0xFFEEF0F8),
+//       appBar: AppBar(title: const Text('Hồ sơ cá nhân'), centerTitle: true),
+//       body: const Center(
+//         child: SingleChildScrollView(
+//           padding: EdgeInsets.all(24),
+//           child: ProfileCard(),
+//         ),
+//       ),
+//     );
+//   }
+// }
