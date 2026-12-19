@@ -59,6 +59,7 @@ flutter:
 
   assets:
     - 1786279627600_279237435440736292_2992143713337009218_8c3cd2eca551fd79b406eb00c70f3359.jpg
+    - assets/logo_dthu.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:

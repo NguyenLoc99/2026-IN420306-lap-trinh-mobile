@@ -6,7 +6,7 @@ const String studentMajor = 'Khoa Công nghệ và Kỹ thuật';
 const String universityName = 'Trường Đại học Đồng Tháp';
 const String courseName = 'Lập trình ứng dụng cho mobile';
 const String avatarPath = '1786279627600_279237435440736292_2992143713337009218_8c3cd2eca551fd79b406eb00c70f3359.jpg';
-const String logoUrl = 'https://dthu.edu.vn/img/logo_icon.png';
+const String logoPath = 'assets/logo_dthu.png';
 
 void main() {
   runApp(const MyApp());
@@ -96,8 +96,8 @@ class ProfileCard extends StatelessWidget {
             const SizedBox(height: 16),
             const Divider(),
             const SizedBox(height: 16),
-            Image.network(
-              logoUrl,
+            Image.asset(
+              logoPath,
               width: 72,
               height: 72,
               errorBuilder: (context, error, stackTrace) =>
