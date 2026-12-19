@@ -1,8 +1,18 @@
 import 'package:flutter/material.dart';
-import 'screens/main_screen.dart';
+import 'package:provider/provider.dart';
+
+import 'controllers/container_dimension_controller.dart';
+import 'screens/page1.dart';
+import 'screens/page2.dart';
+import 'screens/page3.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => ContainerDimensionController(),
+      child: const MyApp(),
+    ),
+  );
 }
 const String avatarPath = 'assets/loc.jpg';
 const String courseName = 'Lập trình ứng dụng cho mobile';
@@ -21,7 +31,12 @@ class MyApp extends StatelessWidget {
       title: 'Hồ sơ cá nhân',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.indigo)),
-      home: const MainScreen(),
+      initialRoute: '/',
+      routes: {
+        '/': (_) => const Page1(),
+        '/second': (_) => const Page2(),
+        '/third': (_) => const Page3(),
+      },
     );
   }
 }

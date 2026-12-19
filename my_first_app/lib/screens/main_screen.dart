@@ -77,6 +77,12 @@ class AppDrawer extends StatelessWidget {
           _item(context, Icons.local_offer, 'Khuyến mãi'),
           const Divider(),
           ListTile(
+            leading: const Icon(Icons.arrow_back),
+            title: const Text('Về Thực hành 3'),
+            onTap: () =>
+                Navigator.popUntil(context, (route) => route.isFirst),
+          ),
+          ListTile(
             leading: const Icon(Icons.edit_note),
             title: const Text('Nhập thông tin'),
             onTap: () {
