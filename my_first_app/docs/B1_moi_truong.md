@@ -2,16 +2,18 @@
 
 Kết quả `flutter doctor` trên máy thực hành (Windows 11):
 
-| Hạng mục | Kết quả |
-|---|---|
-| Flutter 3.50.1 (stable), Dart 3.14.0 | Đạt |
-| Windows | Đạt |
-| Android toolchain (SDK 36.0.0) | Cảnh báo: đường dẫn Android SDK có khoảng trắng |
-| Chrome | Đạt |
-| Visual Studio (build app Windows) | Cảnh báo: thiếu thành phần C++ (không cần cho Android) |
-| Thiết bị kết nối, mạng | Đạt |
+```
+[√] Flutter (Channel stable, 3.50.1)
+[√] Windows Version (Windows 11 or higher)
+[√] Android toolchain - develop for Android devices (Android SDK version 36.0.0)
+[√] Chrome - develop for the web
+[√] Connected device
+[√] Network resources
 
-## Việc còn lại để `flutter doctor` sạch lỗi
+• No issues found!
+```
 
-- Chuyển Android SDK sang thư mục không có khoảng trắng (ví dụ `C:\Android\Sdk`) rồi chạy `flutter config --android-sdk C:\Android\Sdk`.
-- Cài workload "Desktop development with C++" hoặc tắt nền tảng Windows: `flutter config --no-enable-windows-desktop`.
+## Cách đã xử lý cảnh báo
+
+- Android SDK nằm trong đường dẫn có khoảng trắng: chép SDK sang `C:\Android\Sdk`, rồi chạy `flutter config --android-sdk C:\Android\Sdk` và đặt biến `ANDROID_HOME`.
+- Visual Studio thiếu thành phần C++ (chỉ cần cho app Windows): tắt bằng `flutter config --no-enable-windows-desktop`.
