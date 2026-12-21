@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'login_screen.dart';
 import 'main_screen.dart';
+import 'user_screen.dart';
 
 /// Trang khởi đầu (route '/').
 class Page1 extends StatelessWidget {
@@ -33,6 +34,13 @@ class Page1 extends StatelessWidget {
                 MaterialPageRoute(builder: (_) => const LoginScreen()),
               ),
               child: const Text('Xem bài thực hành 4'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const UserScreen()),
+              ),
+              child: const Text('Xem bài thực hành 5'),
             ),
           ],
         ),
